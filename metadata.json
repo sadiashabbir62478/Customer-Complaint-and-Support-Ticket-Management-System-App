@@ -1,0 +1,6 @@
+{
+  "name": "ResolveDesk",
+  "description": "Customer complaint and support ticket management system with role-based dashboards for customers, support agents, and administrators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
